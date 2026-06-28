@@ -1,7 +1,7 @@
 import typer
-import stenographer
+import transcriptor
 import file_writer
-
+import stenographer
 app = typer.Typer()
 
 
@@ -12,8 +12,5 @@ def path(path: str):
 
 @app.command()
 def transcribe(filepath: str):
-    file_writer.save_to_file(stenographer.speech_to_text(filepath))
+    file_writer.create_file(transcriptor.speech_to_text(filepath))
 
-
-if __name__ == "__main__":
-    app()
