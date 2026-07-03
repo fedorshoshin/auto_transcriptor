@@ -1,7 +1,5 @@
 import os
 import datetime
-from os import makedirs
-
 
 def create_file(text: str):
     os.makedirs("transcribes", exist_ok=True)

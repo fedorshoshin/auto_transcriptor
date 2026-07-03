@@ -14,3 +14,8 @@ def path(path: str):
 def transcribe(filepath: str):
     file_writer.create_file(transcriptor.speech_to_text(filepath))
 
+@app.command()
+def write():
+    stenographer.live_transcribe()
+if __name__ == "__main__":
+    app()
